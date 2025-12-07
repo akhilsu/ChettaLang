@@ -1,0 +1,24 @@
+# Fibonacci Sequence
+# Generates first N Fibonacci numbers
+
+para("Fibonacci Sequence Generator")
+para("---")
+
+sookshikku count = chodikku("How many numbers?")
+
+sookshikku a = 0
+sookshikku b = 1
+
+para("Fibonacci sequence:")
+para(a)
+para(b)
+
+pravarthikku(sookshikku i = 2, i < count, i = i + 1) {
+    sookshikku next = a + b
+    para(next)
+    a = b
+    b = next
+}
+
+para("---")
+para("Sequence complete! ✨")

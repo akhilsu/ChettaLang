@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChettaLang - Malayalam Programming Language 🔥</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔥 ChettaLang 🔥</h1>
+            <p class="tagline">Code Like a Malayali! പടച്ചോനേ! 💪</p>
+            <div class="social-links">
+                <a href="https://github.com/akhilsu/ChettaLang" target="_blank" class="github-link">⭐ Star on GitHub</a>
+            </div>
+        </header>
+
+        <main>
+            <div class="editor-section">
+                <div class="toolbar">
+                    <button id="runBtn" class="btn btn-primary">▶ Run Code</button>
+                    <button id="clearBtn" class="btn btn-secondary">🗑️ Clear</button>
+                    <select id="exampleSelect" class="example-select">
+                        <option value="">Load Example...</option>
+                        <option value="hello">Hello World</option>
+                        <option value="variables">Variables</option>
+                        <option value="ifelse">If-Else</option>
+                        <option value="loop">Loop</option>
+                        <option value="input">User Input</option>
+                        <option value="calculator">Calculator</option>
+                    </select>
+                </div>
+                
+                <div class="editor-wrapper">
+                    <div class="editor-container">
+                        <div class="line-numbers" id="lineNumbers"></div>
+                        <textarea id="codeEditor" class="code-editor" spellcheck="false" placeholder="# Write your ChettaLang code here...
+# Example:
+para(&quot;Hello World!&quot;)"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <div class="output-header">
+                    <h3>📺 Output</h3>
+                    <button id="clearOutputBtn" class="btn btn-small">Clear Output</button>
+                </div>
+                <div id="output" class="output-console"></div>
+            </div>
+
+            <div class="syntax-guide">
+                <h2>📚 ChettaLang Syntax Guide</h2>
+                <div class="syntax-grid">
+                    <div class="syntax-card">
+                        <h3>Print Statement</h3>
+                        <code>para("Hello, World!")</code>
+                        <p>Print output to console</p>
+                    </div>
+                    
+                    <div class="syntax-card">
+                        <h3>Variables</h3>
+                        <code>sookshikku name = "Chetta"<br>para(name)</code>
+                        <p>Store and use variables</p>
+                    </div>
+                    
+                    <div class="syntax-card">
+                        <h3>User Input</h3>
+                        <code>sookshikku age = chodikku("Age?")<br>para(age)</code>
+                        <p>Get input from user</p>
+                    </div>
+                    
+                    <div class="syntax-card">
+                        <h3>If-Else</h3>
+                        <code>aanel(x > 5) {<br>&nbsp;&nbsp;para("Big")<br>} allengil {<br>&nbsp;&nbsp;para("Small")<br>}</code>
+                        <p>Conditional statements</p>
+                    </div>
+                    
+                    <div class="syntax-card">
+                        <h3>Loop</h3>
+                        <code>pravarthikku(sookshikku i=1, i<=5, i=i+1) {<br>&nbsp;&nbsp;para(i)<br>}</code>
+                        <p>Repeat code multiple times</p>
+                    </div>
+                    
+                    <div class="syntax-card">
+                        <h3>Math Operations</h3>
+                        <code>+ - * /</code>
+                        <p>Add, subtract, multiply, divide</p>
+                    </div>
+                </div>
+
+                <div class="keywords-section">
+                    <h3>🔑 Keywords</h3>
+                    <div class="keywords-list">
+                        <span class="keyword-tag">para</span> - Print
+                        <span class="keyword-tag">chodikku</span> - Input
+                        <span class="keyword-tag">sookshikku</span> - Variable
+                        <span class="keyword-tag">aanel</span> - If
+                        <span class="keyword-tag">allengil</span> - Else
+                        <span class="keyword-tag">pravarthikku</span> - Loop
+                        <span class="keyword-tag">sathyam</span> - True
+                        <span class="keyword-tag">asathyam</span> - False
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ for Malayalam developers | 
+                <a href="https://github.com/akhilsu/ChettaLang">GitHub</a> | 
+                <a href="https://github.com/akhilsu/ChettaLang/blob/main/README.md">Documentation</a>
+            </p>
+            <p class="inspiration">Inspired by <a href="https://github.com/DulLabs/bhai-lang" target="_blank">BhaiLang</a></p>
+        </footer>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

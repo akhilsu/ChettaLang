@@ -1,0 +1,29 @@
+# Conditional Statements Example
+# This program checks grades based on score
+
+sookshikku score = 85
+
+para("Your score: ")
+para(score)
+
+aanel(score >= 90) {
+    para("Adipoli! 🌟")
+    para("Grade: A")
+    para("Excellent work!")
+} allengil {
+    aanel(score >= 75) {
+        para("Nannaayi! 👍")
+        para("Grade: B")
+        para("Great job!")
+    } allengil {
+        aanel(score >= 60) {
+            para("Okay! 😊")
+            para("Grade: C")
+            para("Good effort!")
+        } allengil {
+            para("Keep trying! 💪")
+            para("Grade: D")
+            para("Practice more!")
+        }
+    }
+}

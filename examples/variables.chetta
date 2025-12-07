@@ -1,0 +1,33 @@
+# Variables and Data Types Example
+
+# String variables
+sookshikku name = "Chetta"
+sookshikku greeting = "Namaskaram"
+
+para(greeting)
+para(name)
+
+# Number variables
+sookshikku age = 25
+sookshikku year = 2025
+
+para("Age: ")
+para(age)
+para("Year: ")
+para(year)
+
+# Arithmetic with variables
+sookshikku a = 10
+sookshikku b = 5
+
+para("Sum: ")
+para(a + b)
+
+para("Difference: ")
+para(a - b)
+
+para("Product: ")
+para(a * b)
+
+para("Quotient: ")
+para(a / b)

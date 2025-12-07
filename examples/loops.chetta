@@ -1,0 +1,25 @@
+# Loop Examples
+# Various looping patterns in ChettaLang
+
+# Count from 1 to 10
+para("Counting 1 to 10:")
+pravarthikku(sookshikku i = 1, i <= 10, i = i + 1) {
+    para(i)
+}
+
+para("---")
+
+# Count even numbers
+para("Even numbers 2 to 20:")
+pravarthikku(sookshikku n = 2, n <= 20, n = n + 2) {
+    para(n)
+}
+
+para("---")
+
+# Countdown
+para("Countdown from 5:")
+pravarthikku(sookshikku count = 5, count >= 1, count = count - 1) {
+    para(count)
+}
+para("Blastoff! 🚀")

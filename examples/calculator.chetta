@@ -1,0 +1,30 @@
+# Simple Calculator
+# Performs basic arithmetic operations
+
+para("🧮 ChettaLang Calculator 🧮")
+para("---")
+
+sookshikku num1 = chodikku("Enter first number:")
+sookshikku num2 = chodikku("Enter second number:")
+
+para("---")
+para("Results:")
+
+para("Addition: ")
+sookshikku sum = num1 + num2
+para(sum)
+
+para("Subtraction: ")
+sookshikku diff = num1 - num2
+para(diff)
+
+para("Multiplication: ")
+sookshikku product = num1 * num2
+para(product)
+
+para("Division: ")
+sookshikku quotient = num1 / num2
+para(quotient)
+
+para("---")
+para("Thank you for using ChettaLang! 🙏")

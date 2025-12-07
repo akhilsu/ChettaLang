@@ -1,0 +1,23 @@
+# Multiplication Table Generator
+# Generates multiplication table for any number
+
+para("Multiplication Table Generator")
+para("---")
+
+sookshikku number = chodikku("Enter a number:")
+
+para("Multiplication table of ")
+para(number)
+para("---")
+
+pravarthikku(sookshikku i = 1, i <= 10, i = i + 1) {
+    sookshikku result = number * i
+    para(number)
+    para(" x ")
+    para(i)
+    para(" = ")
+    para(result)
+}
+
+para("---")
+para("Done! 🎉")

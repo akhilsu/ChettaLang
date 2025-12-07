@@ -1,0 +1,23 @@
+# User Input Example
+# Interactive program that greets the user
+
+para("Welcome to ChettaLang! 🙏")
+
+sookshikku name = chodikku("What is your name?")
+sookshikku age = chodikku("What is your age?")
+sookshikku city = chodikku("Which city are you from?")
+
+para("---")
+para("Nice to meet you!")
+para("Name: ")
+para(name)
+para("Age: ")
+para(age)
+para("City: ")
+para(city)
+
+aanel(age >= 18) {
+    para("You are an adult! 👍")
+} allengil {
+    para("You are young! 😊")
+}

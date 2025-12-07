@@ -1,0 +1,6 @@
+# Hello World Example
+# This is your first ChettaLang program!
+
+para("Namaskaram, Lokam! 🙏")
+para("Hello, World!")
+para("Welcome to ChettaLang!")
